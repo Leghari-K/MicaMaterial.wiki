@@ -120,7 +120,7 @@ To achieve the dark variant of Mica material in Delphi, the same steps apply as 
 
 ![VCL Form Mica Delphi Dark](https://github.com/Leghari-K/MicaMaterial/blob/main/Images/VCL_Form_Mica_Dark_Delphi_1.png)
 
-(Image code snippet, Mica material VCL form, source, [MicaDelphiDark.pas](https://github.com/Leghari-K/MicaMaterial/blob/main/Mica/MicadelphiDark/MicaDelphiDark.pas) on Github)
+(Image code snippet, Mica material VCL form, source, [MicaDelphiDark.pas](https://github.com/Leghari-K/MicaMaterial/blob/main/MicaV2/Mica/MicaDelphiDark/MicaDelphiDarkUnit1.pas) on Github)
 
 The resultant form should apply the dark variant of the Mica theme. Can be used for all subsequent forms created. Settings can be saved in an external module so that code can be reused for forms you might be needed to create.
 
